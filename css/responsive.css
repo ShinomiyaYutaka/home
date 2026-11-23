@@ -211,7 +211,7 @@
     .about_box_name,
     .about_box_like,
     .about_box_comment,
-    .about_box_anime,
+    .about_box_workspace,
     .about_box_can {
         position: relative;
         border: #303030 5px solid;
@@ -271,7 +271,7 @@
     .about_box_name>p,
     .about_box_like>p,
     .about_box_comment>p,
-    .about_box_anime>p,
+    .about_box_workspace>p,
     .about_box_can>p {
         font-size: 22px;
         margin: 0 20px 0 20px;
@@ -300,7 +300,7 @@
     .about_box_name.loaded,
     .about_box_like.loaded,
     .about_box_comment.loaded,
-    .about_box_anime.loaded,
+    .about_box_workspace.loaded,
     .about_box_can.loaded {
         opacity: 1;
         transform: translate(0, 0);
