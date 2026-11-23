@@ -1,9 +1,9 @@
 const mailAddress = 'yutaka.s.arts';
 const gmail = '@gmail.com';
 const menuChangeWait = 400;
-const menus = ['About', 'Music', 'Link', 'Work', 'Contact'];
+const menus = ['About', 'Music', 'Link', 'Work'];
 const menus_id = ['about_card_', 'music_card_', 'link_card_', 'work_card_', 'contact_card_'];
-const musicCount = 9;
+const musicCount = 9; //新曲発表時更新
 
 let menumode = 1;
 let setTimes = [];
