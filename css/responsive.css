@@ -15,7 +15,7 @@
     .enter_wrap {
         position: fixed;
         z-index: 210;
-        width: 35vw;
+        width: 45vw;
         height: 100svh;
         background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8) 0%, rgba(230, 230, 230, 0.8) 100%);
         transform: translate(-100%, 0);
@@ -957,7 +957,7 @@ Link
         font-size: 20px;
     }
 
-    /*
+/*
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
 Work
@@ -1067,7 +1067,89 @@ Work
         transform: translate(0, 0);
     }
 
-    /*
+
+/*
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+Guideline
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+*/
+    .guideline_content {
+        position: absolute;
+        height: calc(100svh - 210px);
+        width: 100%;
+        overflow: hidden;
+        -ms-overflow-style: none;
+        margin: 0 auto;
+        padding-top: 110px;
+        padding-bottom: 100px;
+        left: 50%;
+        transform: translate(-50%, 0);
+    }
+
+    .guideline_content::-webkit-scrollbar {
+        display: none;
+    }
+
+    .guideline_box_wrap {
+        position: absolute;
+        top: 10%;
+        left: 16%;
+    }
+
+    .guideline_box_wrap {
+        position: absolute;
+        top: 10%;
+        left: 20%;
+    }
+
+    .guideline_box {
+        position: relative;
+        width: 70vw;
+        padding-bottom: 1vw;
+        border: #303030 3px solid;
+        box-shadow: 10px 10px 0px 0 #76c2cf;
+        border-radius: 15px;
+        background-color: #f0f0f0c0;
+        opacity: 0;
+        transform: translate(0, 5vw);
+        transition: transform 0.4s, opacity 0.4s;
+    }
+
+    .guideline_box.loaded {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+
+    .guideline_box_title {
+        width: calc(100% + 4px);
+        text-align: center;
+        margin: -3px 0 0.5vw -2px;
+        background-color: #303030;
+        font-size: 3vw;
+        color: #f0f0f0;
+        font-weight: 600;
+        border-radius: 13px 13px 0 0;
+    }
+
+    .guidelines>p {
+        color: #303030;
+        font-weight: 600;
+        margin: 0 0 0 1vw;
+    }
+
+    .guideline_box_text, .guideline_box_text_n, .guideline_box_text_b {
+        font-size: 2vw;
+        margin: 0 0 0 2vw;
+    }
+
+    .guideline_box_link {
+        font-size: 2vw;
+        margin: 0 0 0 2vw;
+    }
+
+/*
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
 Contact

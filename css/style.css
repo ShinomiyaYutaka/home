@@ -1260,7 +1260,7 @@ Work
 
 .work_box {
     position: relative;
-    width: 26vw;
+    width: 32vw;
     padding-bottom: 1vw;
     /*border: #303030 3px solid;*/
     outline: #303030 3px solid;
@@ -1298,7 +1298,7 @@ Work
 }
 
 .works::-webkit-scrollbar {
-    border-radius: 0 0 0.56vw 0;
+    /*border-radius: 0 0 0.56vw 0;*/
 }
 
 .works::-webkit-scrollbar-thumb {}
@@ -1345,6 +1345,97 @@ Work
 .work_chara.loaded {
     opacity: 1;
     transform: translate(0, 0);
+}
+
+/*
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+Guideline
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+*/
+
+.guideline_box_wrap {
+    position: absolute;
+    top: 5%;
+    left: 20%;
+}
+
+.guideline_box {
+    position: relative;
+    width: 70vw;
+    padding-bottom: 1vw;
+    /*border: #303030 3px solid;*/
+    outline: #303030 3px solid;
+    outline-offset: -2px;
+    box-shadow: 14px 14px 0px 0 #76c2cf;
+    border-radius: 0.78125vw;
+    background-color: #f0f0f0;
+    opacity: 0;
+    transform: translate(0, 5vw);
+    transition: transform 0.4s, opacity 0.4s;
+    overflow: hidden;
+}
+
+.guideline_box.loaded {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+.guideline_box_title {
+    width: 100%;
+    text-align: center;
+    margin: -3px 0 0 0;
+    background-color: #303030;
+    font-size: 1.4vw;
+    color: #f0f0f0;
+    font-family: '游ゴシック', "ヒラギノ角ゴ ProN W3", "HiraKakuProN-W6", sans-serif;
+    /*border-radius: 0.6vw 0.6vw 0 0;*/
+}
+
+.guidelines {
+    padding-top: 8px;
+    overflow-y: scroll;
+    max-height: 75svh;
+}
+
+.guidelines::-webkit-scrollbar {
+    /*border-radius: 0 0 0.56vw 0;*/
+}
+
+.guidelines::-webkit-scrollbar-thumb {}
+
+.guidelines::-webkit-scrollbar-track {}
+
+.guidelines>p {
+    color: #303030;
+    font-family: '游ゴシック', "ヒラギノ角ゴ ProN W3", "HiraKakuProN-W6", sans-serif;
+    margin: 0 0 0 1vw;
+}
+
+.guideline_box_text_b {
+    font-size: 1vw;
+    padding-top: 0.5vw;
+    font-weight: 600;
+}
+
+.guideline_box_text_b::before {
+    content: "■";
+}
+
+.guideline_box_text, .guideline_box_text_n {
+    font-size: 1vw;
+    margin: 0 0 0 2vw;
+}
+
+.guideline_box_text::before {
+    content: "・";
+}
+
+.guideline_box_link {
+    font-size: 1vw;
+    margin: 0 0 0 2vw;
+    color: #00008b;
 }
 
 /*
