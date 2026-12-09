@@ -3,7 +3,7 @@ const gmail = '@gmail.com';
 const menuChangeWait = 400;
 const menus = ['About', 'Music', 'Link', 'Work', 'Guideline'];
 const menus_id = ['about_card_', 'music_card_', 'link_card_', 'work_card_', 'guideline_card_'];
-const musicCount = 10; //新曲発表時更新
+const musicCount = 9; //新曲発表時更新
 
 let menumode = 1;
 let setTimes = [];
