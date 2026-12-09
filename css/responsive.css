@@ -1000,7 +1000,7 @@ Work
         border: #303030 3px solid;
         box-shadow: 10px 10px 0px 0 #76c2cf;
         border-radius: 15px;
-        background-color: #f0f0f0c0;
+        background-color: #f0f0f0;
         opacity: 0;
         transform: translate(0, 5vw);
         transition: transform 0.4s, opacity 0.4s;
@@ -1111,7 +1111,7 @@ Guideline
         border: #303030 3px solid;
         box-shadow: 10px 10px 0px 0 #76c2cf;
         border-radius: 15px;
-        background-color: #f0f0f0c0;
+        background-color: #f0f0f0;
         opacity: 0;
         transform: translate(0, 5vw);
         transition: transform 0.4s, opacity 0.4s;
